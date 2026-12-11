@@ -1,13 +1,13 @@
-class Solution:
-    def runningSum(self, nums: List[int]) -> List[int]:
+class Solution(object):
+    def runningSum(self, nums):
+        """
+        :type nums: List[int]
+        :rtype: List[int]
+        """
         result = []
         total = 0
         for i in nums:
-             total += i
-             result.append(total)
-        return result     
-
-
-
-
-        
+            total+= i
+            result.append(total)
+        return result
+            
